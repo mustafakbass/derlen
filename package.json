@@ -1,0 +1,14 @@
+{
+  "name": "derlen-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd packages/backend && npx nodemon index.js",
+    "start:frontend": "cd packages/frontend && flutter run -d chrome",
+    "start:all": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.2"
+  }
+}
